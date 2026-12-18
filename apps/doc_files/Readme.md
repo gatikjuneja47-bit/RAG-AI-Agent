@@ -1,0 +1,1 @@
+- **`apps/doc_files/`:** Keep this folder (the `.gitkeep` file ensures Git includes it). Uploaded PDFs are saved here temporarily while the app processes them.
