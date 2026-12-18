@@ -20,3 +20,14 @@ An interactive Retrieval-Augmented Generation (RAG) web app that lets you upload
 1. **Install dependencies:**
    ```bash
    pip install streamlit python-dotenv langchain langchain-community langchain-text-splitters langchain-google-genai langchain-groq langgraph pypdf
+
+## Prerequisites (For New Users)
+
+## Before running the app, make sure you have the following set up:
+
+### 1. API Keys (`.env` file)
+Create a file named `.env` in the same directory as `5_rag_agent.py` and add your **Google Gemini** and **Groq** API keys:
+
+```env
+GOOGLE_API_KEY=your_gemini_api_key_here
+GROQ_API_KEY=your_groq_api_key_here
